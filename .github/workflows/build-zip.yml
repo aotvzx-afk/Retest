@@ -24,7 +24,8 @@ jobs:
 
       - name: Unzip project
         run: |
-          unzip -q "RETEST limpo para Android Studio.zip"
+          ls *.zip
+          unzip -q *.zip
           ls source/
 
       - name: Build debug APK
